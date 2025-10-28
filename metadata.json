@@ -1,0 +1,5 @@
+{
+  "name": "Product Showcase SPA",
+  "description": "A single-page application to browse, create, like, and delete product cards. It features filtering, searching, editing, and pagination, with all data managed in a client-side store.",
+  "requestFramePermissions": []
+}
